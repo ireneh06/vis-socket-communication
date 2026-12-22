@@ -11,6 +11,9 @@
             <option value="$PROJECT_DIR$" />
             <option value="$PROJECT_DIR$/general" />
             <option value="$PROJECT_DIR$/general/EnvironmentI" />
+            <option value="$PROJECT_DIR$/jaxb" />
+            <option value="$PROJECT_DIR$/jaxb/Primitive_Json" />
+            <option value="$PROJECT_DIR$/jaxb/Primitive_Xml" />
             <option value="$PROJECT_DIR$/rmi" />
             <option value="$PROJECT_DIR$/rmi/Primitive_RmiClient" />
             <option value="$PROJECT_DIR$/rmi/Primitive_RmiInterface" />

@@ -24,6 +24,8 @@ include(
     ":rmi:Primitive_RmiServer",
     ":rmi:Primitive_RmiClient",
     ":test:Hello",
+    ":jaxb:Primitive_Xml",
+    ":jaxb:Primitive_Json",
     ":rmi:Primitive_Servlet"
     )
 
